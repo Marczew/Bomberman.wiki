@@ -12,10 +12,10 @@ W grze będzie widoczny "postęp do uratowania ukochanej", a przejście całej g
 >< 50 % czasu'
 
 * **DOBRE**: BFL została uratowana, a następnie podziękowała BM, który został jej najlepszym przyjacielem.
->>= 50% i <= 80 % czasu
+>\>= 50% i <= 80 % czasu
 
 * **ŚREDNIO DOBRE**: BFL została uratowana, a następnie powiedziała BM, że jest głupi, iż wyruszył jej na ratunek (przecież to było takie niebezpieczne i wgl...)
->> 80% i < 100% czasu
+>\> 80% i < 100% czasu
 
 * **ZŁE**: BFL nie została uratowana, ale za to zjadł ją smok.
 >= 100 % czasu
