@@ -8,8 +8,14 @@ Smok porwał ukochaną BombMana - BombLady (**BL**) albo BombFutureLady (**BFL**
 W grze będzie widoczny "postęp do uratowania ukochanej", a przejście całej gry będzie posiadać limit czasowy.
 
 ### Zakończenia (w zależności od czasu przejścia wszystkich poziomów):
+* **BARDZO DOBRE**: BFL została uratowana, a następnie wyszła za mąż za BM
+< 50 % czasu
 
-Dobre: BM uratował BFL, a potem wzieli ślub ( < 50% czasu na pokonanie wszystkich poziomów)
-Średnio - dobre: BM uratował BFL, a ta mu podziękowała i zostali najlepszymi przyjaciółmi (BFF; Friendzoned; >=50% i <=80%)
-Mało - dobre: BM uratował BFL, a ta powiedziała, że jest głupi, iż wgl po nią wyruszył (>80%; <100%)
-Złe: BM nie uratował BFL, a tą zjadł smok.
+* **DOBRE**: BFL została uratowana, a następnie podziękowała BM, który został jej najlepszym przyjacielem.
+>= 50% i <= 80 % czasu
+
+* **ŚREDNIO DOBRE**: BFL została uratowana, a następnie powiedziała BM, że jest głupi, iż wyruszył jej na ratunek (przecież to było takie niebezpieczne i wgl...)
+> 80% i < 100% czasu
+
+* **ZŁE**: BFL nie została uratowana, ale za to zjadł ją smok.
+= 100 % czasu
