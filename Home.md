@@ -9,7 +9,7 @@ W grze będzie widoczny "postęp do uratowania ukochanej", a przejście całej g
 
 ### Zakończenia (w zależności od czasu przejścia wszystkich poziomów):
 * **BARDZO DOBRE**: BFL została uratowana, a następnie wyszła za mąż za BM.
->< 50 % czasu'
+>< 50 % czasu
 
 * **DOBRE**: BFL została uratowana, a następnie podziękowała BM, który został jej najlepszym przyjacielem.
 >\>= 50% i <= 80 % czasu
