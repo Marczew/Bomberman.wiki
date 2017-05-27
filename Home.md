@@ -1,8 +1,8 @@
-### Welcome to the Bomberman wiki!
+# ### Welcome to the Bomberman wiki!
 
 Naszym zadaniem jest stworzenie kompletnej **gry Bomberman** w języku **C#**, którą zainstalujemy na smartfonie z systemem **Windows Mobile**.
 
-Wstępna fabuła gry:
+## Wstępna fabuła gry:
 
 Ukochana - nikt by nie ratował żony czy dziewczyny (nie taki jest stereotyp bohatera). Może niech będzie BombLady? Albo BombFutureLady (w skrócie: BFL)?
 W grze widoczny "postęp do uratowania ukochanej".
